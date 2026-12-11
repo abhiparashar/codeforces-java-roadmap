@@ -4,6 +4,8 @@ Goal: reach **Expert (rating 1600+)** by about month 14–16, then use the remai
 
 Time needed: about **10–12 hours a week** (1.5 hours on weekdays, plus a contest on the weekend).
 
+Aiming for a quant or SWE role at an HFT firm? Run the companion track in parallel: **[hft-quant-prep](https://github.com/abhiparashar/hft-quant-prep)**, a 12-month mental math + probability plan.
+
 ---
 
 ## 0. How to use this guide
