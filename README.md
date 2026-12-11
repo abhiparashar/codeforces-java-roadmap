@@ -205,6 +205,7 @@ for (int i = 0; i < arr.length; i++) {
 - 🎥 Priyansh Agarwal: *Competitive Programming Roadmap | 0 to 6⭐ and Candidate Master* (Hindi/English): https://www.youtube.com/watch?v=n-Xkbqcfi9w
 - 🎥 Colin Galen: *My Competitive Programming Journey (and how to practice)* (English): https://www.youtube.com/watch?v=cQSIxGtCsIU
 - 🎥 Kunal Kushwaha: *Java + DSA + Interview Preparation Course* (English, **Java**). Watch only the Java basics videos for now: https://www.youtube.com/playlist?list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ
+- 🎥 MagentaCobra (Codeforces Master, max 2237): *My Java Competitive Programming Template (and advice on how to write one yourself)* (English, **Java**). Compare his template with the one in section 3.1: https://www.youtube.com/watch?v=d7Vqq_CBg-w
 
 **Exit test:** you can read input, print output, and get "Accepted" without help.
 
@@ -217,28 +218,57 @@ for (int i = 0; i < arr.length; i++) {
 - Simple math: even/odd, `%` (remainder), divisibility, min/max, ceiling division `(a + b - 1) / b`
 - "Implementation" problems: just do exactly what the statement says, carefully
 
-### Where to learn
-- **USACO Guide → Bronze** (https://usaco.guide/bronze): read "Time Complexity", "Simulation", "Complete Search", "Sorting"
-- Book: **Competitive Programmer's Handbook** (Antti Laaksonen, free PDF), chapters 1–3
+### Reading list: Newbie (0 → 1100)
+
+**CPH** = *Competitive Programmer's Handbook* by Antti Laaksonen, a [free PDF](https://cses.fi/book/book.pdf). The USACO Guide pages have a language switch at the top. Pick **Java**.
+
+Read one row, then solve 3–5 problems on it **the same day**.
+
+| Done | Topic | Read |
+|---|---|---|
+| [ ] | Reading input and printing output | [USACO: Input & Output](https://usaco.guide/general/input-output?lang=java), [Fast I/O](https://usaco.guide/general/fast-io?lang=java) |
+| [ ] | `int` vs `long`, overflow | [USACO: Data Types](https://usaco.guide/general/data-types?lang=java) |
+| [ ] | Time complexity (Big-O) | [USACO: Time Complexity](https://usaco.guide/bronze/time-comp), CPH ch. 2 |
+| [ ] | Simulation (do exactly what the statement says) | [USACO: Simulation](https://usaco.guide/bronze/simulation) |
+| [ ] | Ad hoc and casework (think, then split into cases) | [USACO: Ad Hoc](https://usaco.guide/bronze/ad-hoc), [Casework](https://usaco.guide/bronze/casework) |
+| [ ] | Complete search (try every option) | [USACO: Basic Complete Search](https://usaco.guide/bronze/intro-complete), CPH ch. 5 |
+| [ ] | Sorting basics | [USACO: Intro to Sorting](https://usaco.guide/bronze/intro-sorting), CPH ch. 3 |
+| [ ] | Sets and maps (first look) | [USACO: Intro to Sets & Maps](https://usaco.guide/bronze/intro-sets) |
+| [ ] | Simple greedy (take the best choice now) | [USACO: Intro to Greedy](https://usaco.guide/bronze/intro-greedy) |
+| [ ] | Debugging your own code | [USACO: Basic Debugging](https://usaco.guide/general/basic-debugging?lang=java), [Debugging Checklist](https://usaco.guide/general/debugging-checklist) |
 
 ### Watch
 - 🎥 Kunal Kushwaha Java + DSA course (English, **Java**): videos on arrays, strings, and time complexity. https://www.youtube.com/playlist?list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ
 - 🎥 Abdul Bari: *Algorithms* (English). Watch the first videos, on time complexity. https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O
 - 🎥 Luv: *Competitive Programming/DSA Course* (Hindi). Watch the early episodes on time complexity and basics. https://www.youtube.com/playlist?list=PLauivoElc3ggagradg8MfOZreCMmXMmJ-
 
-### Problems: CSES Introductory
-- [ ] Weird Algorithm
-- [ ] Missing Number
-- [ ] Repetitions
-- [ ] Increasing Array
-- [ ] Permutations
-- [ ] Number Spiral
-- [ ] Two Knights
-- [ ] Two Sets
-- [ ] Bit Strings
-- [ ] Trailing Zeros
-- [ ] Coin Piles
-- [ ] Palindrome Reorder
+### Problems: CSES Introductory (with a grandmaster's solutions)
+
+Errichto (Codeforces Legendary Grandmaster at his peak) solved **exactly these 12 problems** live on stream and put his code on GitHub.
+
+- 🎥 Errichto: *CSES Introductory Problems* (problems 1–12): https://www.youtube.com/watch?v=pL7Jy3g62GM
+- 💻 His code: https://github.com/Errichto/youtube/tree/master/CSES/Introductory
+
+**How to use it:** solve the problem yourself in Java first, and get "Accepted". Only then watch his part of the stream and read his code. Write down one thing he did better (shorter, simpler, or a trick you missed).
+
+| Done | Problem | Errichto's code (C++) |
+|---|---|---|
+| [ ] | Weird Algorithm | [01-weird.cpp](https://github.com/Errichto/youtube/blob/master/CSES/Introductory/01-weird.cpp) |
+| [ ] | Missing Number | [02-missing.cpp](https://github.com/Errichto/youtube/blob/master/CSES/Introductory/02-missing.cpp) |
+| [ ] | Repetitions | [03-repetitions.cpp](https://github.com/Errichto/youtube/blob/master/CSES/Introductory/03-repetitions.cpp) |
+| [ ] | Increasing Array | [04-increasing.cpp](https://github.com/Errichto/youtube/blob/master/CSES/Introductory/04-increasing.cpp) |
+| [ ] | Permutations | [05-permutations.cpp](https://github.com/Errichto/youtube/blob/master/CSES/Introductory/05-permutations.cpp) |
+| [ ] | Number Spiral | [06-number.cpp](https://github.com/Errichto/youtube/blob/master/CSES/Introductory/06-number.cpp) |
+| [ ] | Two Knights | [07-two-knights.cpp](https://github.com/Errichto/youtube/blob/master/CSES/Introductory/07-two-knights.cpp) |
+| [ ] | Two Sets | [08-two-sets.cpp](https://github.com/Errichto/youtube/blob/master/CSES/Introductory/08-two-sets.cpp) |
+| [ ] | Bit Strings | [09-bit-strings.cpp](https://github.com/Errichto/youtube/blob/master/CSES/Introductory/09-bit-strings.cpp) |
+| [ ] | Trailing Zeros | [10-trailing.cpp](https://github.com/Errichto/youtube/blob/master/CSES/Introductory/10-trailing.cpp) |
+| [ ] | Coin Piles | [11-coin-piles.cpp](https://github.com/Errichto/youtube/blob/master/CSES/Introductory/11-coin-piles.cpp) |
+| [ ] | Palindrome Reorder | [12-palindrome.cpp](https://github.com/Errichto/youtube/blob/master/CSES/Introductory/12-palindrome.cpp) |
+
+Finished all 12 and want more? Errichto also solved the other 12 Introductory problems (Gray Code → Grid Path Description):
+- 🎥 *CSES Introductory Problems part II*: https://www.youtube.com/watch?v=cRHe4Ig3JnE
+- 💻 Files `13-gray.cpp` to `24-grid-path.cpp` in the same folder.
 
 ### Problems: Codeforces 800–1000 (classic starters)
 - [ ] 4A Watermelon
@@ -272,6 +302,153 @@ for (int i = 0; i < arr.length; i++) {
 
 Then: **Problemset → filter rating 800–1000 → sort by "solved" count**, and solve **70 more**.
 
+### Read a Java grandmaster's code
+
+**uwi** is a Codeforces International Grandmaster who still submits in **Java** (48 of his last 50 submissions were Java 21 when this was checked in December 2026).
+
+- His submissions: https://codeforces.com/submissions/uwi
+- Another way: after you get "Accepted" on any Codeforces problem, open the problem's **Status** tab and filter by language **Java** and verdict **Accepted**. Then read a short solution from a high-rated user (red or orange name).
+
+Read for **style only**: how they name variables, read input, and keep code short. Don't copy their template yet.
+
+### Find your own bugs: stress testing
+
+**The problem:** you get "Wrong Answer on test 5", but Codeforces doesn't show you test 5.
+**The fix:** write a slow solution that you're sure is correct, then let the computer try thousands of random small tests until your fast solution and the slow one disagree.
+
+- 🎥 Errichto: *How to test your solution in Competitive Programming, on Linux?*: https://www.youtube.com/watch?v=JXTVOyQpSGM
+- 💻 His files (C++): https://github.com/Errichto/youtube/tree/master/testing
+
+The same idea in Java. Example problem: *given n distinct numbers, print the second smallest.*
+
+`Main.java`: your fast solution, with a hidden bug.
+
+```java
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        // How many numbers.
+        int n = sc.nextInt();
+        // Read the numbers.
+        Integer[] a = new Integer[n];
+        for (int i = 0; i < n; i++) {
+            a[i] = sc.nextInt();
+        }
+        // BUG: sorts only positions 0..n-2, so the last number is left out.
+        Arrays.sort(a, 0, n - 1);
+        // After sorting, the second smallest is at position 1.
+        System.out.println(a[1]);
+    }
+}
+```
+
+`Brute.java`: slow but surely correct (tries every number).
+
+```java
+import java.util.*;
+
+public class Brute {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        // How many numbers.
+        int n = sc.nextInt();
+        // Read the numbers.
+        int[] a = new int[n];
+        for (int i = 0; i < n; i++) {
+            a[i] = sc.nextInt();
+        }
+        // Try every number as the answer.
+        for (int i = 0; i < n; i++) {
+            // Count how many numbers are smaller than a[i].
+            int smaller = 0;
+            for (int j = 0; j < n; j++) {
+                if (a[j] < a[i]) {
+                    smaller++;
+                }
+            }
+            // Exactly one number is smaller, so a[i] is the second smallest.
+            if (smaller == 1) {
+                System.out.println(a[i]);
+            }
+        }
+    }
+}
+```
+
+`Gen.java`: makes one random small test.
+
+```java
+import java.util.*;
+
+public class Gen {
+    public static void main(String[] args) {
+        // The test number is the seed, so test 7 is always the same test 7.
+        Random rnd = new Random(Long.parseLong(args[0]));
+        // Small n: a small failing test is easy to check by hand.
+        int n = 2 + rnd.nextInt(9);
+        System.out.println(n);
+        // Remembers which numbers we already used (numbers must be distinct).
+        HashSet<Integer> used = new HashSet<>();
+        // Builds the line of numbers.
+        StringBuilder line = new StringBuilder();
+        while (used.size() < n) {
+            // A random number from 1 to 10.
+            int x = 1 + rnd.nextInt(10);
+            // Skip it if we already used it.
+            if (used.contains(x)) {
+                continue;
+            }
+            used.add(x);
+            line.append(x).append(' ');
+        }
+        System.out.println(line.toString().trim());
+    }
+}
+```
+
+`stress.sh`: runs test 1, 2, 3, … and stops at the first test where the answers differ.
+
+```bash
+# Compile all three programs once.
+javac Main.java Brute.java Gen.java
+# Run test 1, 2, 3, ... until the answers differ.
+for ((i = 1; ; i++)); do
+    echo "test $i"
+    # Make a random input file.
+    java Gen $i > input.txt
+    # Your fast solution's answer.
+    java Main < input.txt > out1.txt
+    # The slow but surely correct answer.
+    java Brute < input.txt > out2.txt
+    # diff prints nothing when the files match. -w ignores spaces.
+    if ! diff -w out1.txt out2.txt; then
+        echo "Answers differ on this input:"
+        cat input.txt
+        break
+    fi
+done
+```
+
+Tested locally (OpenJDK 25):
+
+```
+$ bash stress.sh
+test 1
+1c1
+< 4
+---
+> 3
+Answers differ on this input:
+8
+9 8 4 5 7 10 3 1
+```
+
+The smallest number, `1`, is the **last** one, and the buggy sort skipped it. After fixing the line to `Arrays.sort(a);`, tests 1–20 all passed.
+
+Java starts slowly, so this runs only a few tests per second. That's fine, because a bug usually shows up within the first 100 tests.
+
 ### Contests
 - Every Div 4 and Div 3. Goal: always solve A and B.
 
@@ -289,9 +466,20 @@ Then: **Problemset → filter rating 800–1000 → sort by "solved" count**, an
 5. **Binary search**: on a sorted array, and "first position where the condition becomes true"
 6. **Java collections**: HashMap, TreeMap, TreeSet, PriorityQueue (section 3.3)
 
-### Where to learn
-- USACO Guide → **Silver**: "Prefix Sums", "Two Pointers", "Binary Search", "Sorting with Custom Comparators", "Greedy"
-- **Codeforces EDU → ITMO Academy pilot course** (codeforces.com/edu/courses): "Two Pointers Method", "Binary Search". Do the steps in order.
+### Reading list: Newbie → Pupil (1100 → 1200)
+
+| Done | Topic | Read |
+|---|---|---|
+| [ ] | Prefix sums | [USACO: Prefix Sums](https://usaco.guide/silver/prefix-sums), [More Prefix Sums](https://usaco.guide/silver/more-prefix-sums) (2D, difference arrays) |
+| [ ] | Sorting with your own rule (comparators) | [USACO: Custom Comparators](https://usaco.guide/silver/sorting-custom) |
+| [ ] | Greedy after sorting | [USACO: Greedy with Sorting](https://usaco.guide/silver/greedy-sorting), CPH ch. 6 |
+| [ ] | Two pointers | [USACO: Two Pointers](https://usaco.guide/silver/two-pointers), ITMO EDU "Two Pointers Method" (https://codeforces.com/edu/courses) |
+| [ ] | Binary search on a sorted array | [USACO: Binary Search on a Sorted Array](https://usaco.guide/silver/binary-search-sorted-array) |
+| [ ] | Binary search on the answer | [USACO: Binary Search](https://usaco.guide/silver/binary-search), [CP-Algorithms: Binary search](https://cp-algorithms.com/num_methods/binary_search.html), ITMO EDU "Binary Search" |
+| [ ] | Priority queue (heap) | [USACO: Priority Queues](https://usaco.guide/silver/priority-queues) |
+| [ ] | TreeSet / TreeMap (sorted sets and maps) | [USACO: Sorted Sets](https://usaco.guide/gold/intro-sorted-sets), section 3.3 of this guide |
+| [ ] | Generating subsets and permutations (recursion) | [USACO: Complete Search with Recursion](https://usaco.guide/bronze/complete-rec) |
+| [ ] | Why two pointers is fast (amortized analysis) | CPH ch. 8 |
 
 ### Watch
 - 🎥 Errichto: *Binary Search tutorial* (English). The single best binary search video. https://www.youtube.com/watch?v=GU7DpgHINWQ
@@ -352,9 +540,20 @@ Then: filter **rating 1000–1300**, tags `greedy`, `sortings`, `binary search`,
 4. **Constructive problems**: "build an array/string with property X". Practice small cases by hand.
 5. **Stack / queue tricks**: monotonic stack (nearest smaller value)
 
-### Where to learn
-- **CP-Algorithms** (cp-algorithms.com): "Euclidean algorithm", "Sieve of Eratosthenes", "Binary Exponentiation"
-- Competitive Programmer's Handbook, chapters on number theory and bit manipulation
+### Reading list: Pupil → Specialist (1200 → 1400)
+
+| Done | Topic | Read |
+|---|---|---|
+| [ ] | GCD and LCM | [CP-Algorithms: Euclidean algorithm](https://cp-algorithms.com/algebra/euclid-algorithm.html), CPH ch. 21 |
+| [ ] | Primes, the sieve, divisors | [USACO: Divisibility](https://usaco.guide/gold/divisibility), [CP-Algorithms: Sieve](https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html), [Number of divisors](https://cp-algorithms.com/algebra/divisors.html) |
+| [ ] | Prime factorization in O(√n) | [CP-Algorithms: Integer factorization](https://cp-algorithms.com/algebra/factorization.html) (read only "Trial division") |
+| [ ] | Modular arithmetic | [USACO: Modular Arithmetic](https://usaco.guide/gold/modular) |
+| [ ] | Fast power | [CP-Algorithms: Binary Exponentiation](https://cp-algorithms.com/algebra/binary-exp.html) |
+| [ ] | Bit manipulation | [USACO: Intro to Bitwise Operators](https://usaco.guide/silver/intro-bitwise), [CP-Algorithms: Bit manipulation](https://cp-algorithms.com/algebra/bit-manipulation.html), CPH ch. 10 |
+| [ ] | Monotonic stack | [USACO: Stacks](https://usaco.guide/gold/stacks) |
+| [ ] | Sliding window (min/max of every window) | [USACO: Sliding Window](https://usaco.guide/gold/sliding-window), [CP-Algorithms: Minimum stack / queue](https://cp-algorithms.com/data_structures/stack_queue_modification.html) |
+| [ ] | HashMap tricks (counting, pairs) | [USACO: Hashmaps](https://usaco.guide/gold/hashmaps) |
+| [ ] | Constructive problems | No reading. Solve Codeforces problems with the tag `constructive algorithms` (rating 1000–1400) and try small cases on paper. |
 
 ### Watch
 - 🎥 Luv: *Number Theory Tutorials* (Hindi). Covers GCD, sieve, and modular arithmetic. https://www.youtube.com/playlist?list=PLauivoElc3giVROwL-6g9hO-LlSen_NaV
@@ -396,7 +595,15 @@ DP means solving a big problem by saving answers to smaller problems so you neve
 
 **Learn, in order:** 1D DP (stairs, coins) → knapsack → grid DP → LIS (longest increasing subsequence) → DP on strings (edit distance) → interval DP
 
-**Where:** USACO Guide Gold → "Introduction to DP", "Knapsack DP", "Paths on Grids", "LIS"
+**Reading list: Specialist → Expert (DP part)**
+
+| Done | Topic | Read |
+|---|---|---|
+| [ ] | What DP is, 1D DP | [USACO: Intro to DP](https://usaco.guide/gold/intro-dp), CPH ch. 7 |
+| [ ] | Knapsack | [USACO: Knapsack DP](https://usaco.guide/gold/knapsack) |
+| [ ] | Grid DP | [USACO: Paths on Grids](https://usaco.guide/gold/paths-grids) |
+| [ ] | LIS (longest increasing subsequence) | [USACO: LIS](https://usaco.guide/gold/lis) |
+| [ ] | Interval DP | [USACO: DP on Ranges](https://usaco.guide/gold/dp-ranges) |
 
 **Watch:**
 - 🎥 Errichto: *Dynamic Programming lectures* (English, 3 videos). The best first DP videos. https://www.youtube.com/playlist?list=PLl0KD3g-oDOGJUdmhFk19LaPgrfmAGQfo
@@ -449,7 +656,19 @@ A graph is dots (nodes) connected by lines (edges), like cities and roads.
 
 **Learn, in order:** storing a graph (adjacency list, `ArrayList<Integer>[]`) → DFS → BFS (shortest path when every edge costs 1) → grids as graphs → connected components → cycle detection → topological sort → DSU (Disjoint Set Union) → Dijkstra (shortest path with weights)
 
-**Where:** USACO Guide Silver → "Graph Traversal", "Flood Fill"; Gold → "Shortest Paths", "Topological Sort", "DSU". ITMO EDU → "Disjoint Sets Union".
+**Reading list: Specialist → Expert (graph part)**
+
+| Done | Topic | Read |
+|---|---|---|
+| [ ] | What a graph is, how to store it | [USACO: Intro to Graphs](https://usaco.guide/bronze/intro-graphs), CPH ch. 11 |
+| [ ] | DFS and BFS | [USACO: Graph Traversal](https://usaco.guide/silver/graph-traversal), [CP-Algorithms: DFS](https://cp-algorithms.com/graph/depth-first-search.html), [BFS](https://cp-algorithms.com/graph/breadth-first-search.html), CPH ch. 12 |
+| [ ] | Grids as graphs | [USACO: Flood Fill](https://usaco.guide/silver/flood-fill) |
+| [ ] | Trees (first look) | [USACO: Intro to Tree Algorithms](https://usaco.guide/silver/intro-tree) |
+| [ ] | Shortest path when every edge costs 1 | [USACO: Unweighted Shortest Paths](https://usaco.guide/gold/unweighted-shortest-paths) |
+| [ ] | Topological sort | [USACO: Topological Sort](https://usaco.guide/gold/toposort), [CP-Algorithms](https://cp-algorithms.com/graph/topological-sort.html), CPH ch. 16 |
+| [ ] | DSU (Disjoint Set Union) | [USACO: DSU](https://usaco.guide/gold/dsu), [CP-Algorithms: DSU](https://cp-algorithms.com/data_structures/disjoint_set_union.html), ITMO EDU "Disjoint Sets Union" |
+| [ ] | Dijkstra (weighted shortest paths) | [USACO: Shortest Paths](https://usaco.guide/gold/shortest-paths), [CP-Algorithms: Dijkstra](https://cp-algorithms.com/graph/dijkstra.html), CPH ch. 13 |
+| [ ] | MST (minimum spanning tree) | [USACO: MST](https://usaco.guide/gold/mst), [CP-Algorithms: Kruskal](https://cp-algorithms.com/graph/mst_kruskal.html), CPH ch. 15 |
 
 **Watch:**
 - 🎥 Striver: *Graph Series* (English, shows **Java**). BFS, DFS, topological sort, Dijkstra, DSU. https://www.youtube.com/playlist?list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn
@@ -496,10 +715,18 @@ Then: filter **rating 1400–1700**, tags `dp`, `graphs`, `dfs and similar`. Sol
 4. **Binary search on the answer** (harder versions)
 5. **Sparse table**: range minimum with no updates, in O(1)
 
-### Where
-- **ITMO EDU → "Segment Tree" (part 1 and part 2)**. This is the best free course for it.
-- CP-Algorithms: "Fenwick Tree", "Segment Tree", "LCA (binary lifting)"
-- USACO Guide Gold → "Point Update Range Sum", "Tree Euler Tour"
+### Reading list: Expert (1600 → 1750)
+
+| Done | Topic | Read |
+|---|---|---|
+| [ ] | Range queries (overview) | CPH ch. 9 |
+| [ ] | Fenwick tree | [USACO: Point Update Range Sum](https://usaco.guide/gold/PURS), [CP-Algorithms: Fenwick](https://cp-algorithms.com/data_structures/fenwick.html) |
+| [ ] | Segment tree | ITMO EDU "Segment Tree" part 1 (the best free course for it), [CP-Algorithms: Segment Tree](https://cp-algorithms.com/data_structures/segment_tree.html) |
+| [ ] | Lazy propagation | ITMO EDU "Segment Tree" part 2, CPH ch. 28 |
+| [ ] | Sparse table | [CP-Algorithms: Sparse Table](https://cp-algorithms.com/data_structures/sparse-table.html) |
+| [ ] | Tree diameter, subtree sizes | [USACO: Tree Diameter](https://usaco.guide/gold/tree-diameter), CPH ch. 14 |
+| [ ] | Euler tour (flatten a tree into an array) | [USACO: Euler Tour](https://usaco.guide/gold/tree-euler), CPH ch. 18 |
+| [ ] | LCA with binary lifting | [USACO: Binary Jumping](https://usaco.guide/plat/binary-jump), [CP-Algorithms: LCA](https://cp-algorithms.com/graph/lca_binary_lifting.html) |
 
 ### Watch
 - 🎥 CodeNCode: *Segment Tree* (English). Step by step from zero. https://www.youtube.com/playlist?list=PL5DyztRVgtRWt0Kgy7fCN9OSPgr6AI3DO
@@ -547,9 +774,18 @@ Then: filter **rating 1600–1800**, **mixed tags** (don't pick a tag, so you mu
 3. **Strings**: prefix function (KMP), Z-function, string hashing
 4. Problem patterns: "fix one element and count the rest", "think backwards", "contribution technique"
 
-### Where
-- CP-Algorithms: "Modular Inverse", "Prefix function", "Z-function", "String Hashing"
-- USACO Guide Gold/Platinum for bitmask DP and digit DP
+### Reading list: Expert → Candidate Master (1750 → 1900)
+
+| Done | Topic | Read |
+|---|---|---|
+| [ ] | Combinatorics, nCr % MOD | [USACO: Combinatorics](https://usaco.guide/gold/combo), [CP-Algorithms: Binomial coefficients](https://cp-algorithms.com/combinatorics/binomial-coefficients.html), CPH ch. 22 |
+| [ ] | Modular inverse | [CP-Algorithms: Modular Inverse](https://cp-algorithms.com/algebra/module-inverse.html) |
+| [ ] | Bitmask DP | [USACO: Bitmask DP](https://usaco.guide/gold/dp-bitmasks) |
+| [ ] | Digit DP | [USACO: Digit DP](https://usaco.guide/gold/digit-dp) |
+| [ ] | DP on trees | [USACO: DP on Trees](https://usaco.guide/gold/dp-trees), [All Roots](https://usaco.guide/gold/all-roots) (rerooting) |
+| [ ] | KMP (prefix function) | [CP-Algorithms: Prefix function](https://cp-algorithms.com/string/prefix-function.html), CPH ch. 26 |
+| [ ] | Z-function | [CP-Algorithms: Z-function](https://cp-algorithms.com/string/z-function.html) |
+| [ ] | String hashing | [USACO: Hashing](https://usaco.guide/gold/hashing), [CP-Algorithms: String Hashing](https://cp-algorithms.com/string/string-hashing.html) |
 
 ### Watch
 - 🎥 Kartik Arora: *DP with Bitmasks* (English): https://www.youtube.com/playlist?list=PLb3g_Z8nEv1icFNrtZqByO1CrWVHLlO5g
@@ -666,3 +902,24 @@ Rough total by month 24: **about 900–1000 problems**.
 | Priyansh Agarwal / TLE Eliminators | Hindi/English | Codeforces roadmaps, rating-wise problem sheets | https://www.youtube.com/@PriyanshAgarwal |
 
 Most of these channels write C++. The **ideas are the same in Java**: watch the explanation, then write the code yourself in Java.
+
+---
+
+## 8. Code from Masters and Grandmasters
+
+The ranks are each person's **highest** Codeforces rank (checked on the Codeforces API in December 2026). All the code is C++, except uwi's.
+
+**Rule:** never copy a library you couldn't write yourself. Write your own version first, then compare it with theirs.
+
+| Repo | Whose | Video to watch with it | Use it from |
+|---|---|---|---|
+| [Errichto/youtube](https://github.com/Errichto/youtube) | Errichto, Legendary Grandmaster | His CSES and testing videos (Phase 1). Channel: https://www.youtube.com/@Errichto | **Phase 1 (now)** |
+| [codeforces.com/submissions/uwi](https://codeforces.com/submissions/uwi) | uwi, International Grandmaster (**Java**) | — | **Phase 1 (now)**, for style |
+| [cp-algorithms](https://github.com/cp-algorithms/cp-algorithms) | Community (source of cp-algorithms.com) | — | Phase 2: look up the theory of a topic |
+| [ShahjalalShohag/code-library](https://github.com/ShahjalalShohag/code-library) | Shahjalal Shohag (YouKn0wWho), Grandmaster | — | Phase 3: a huge library, organised by topic |
+| [bqi343/cp-notebook](https://github.com/bqi343/cp-notebook) | Benq, Legendary Grandmaster | Pairs with USACO Guide (he co-wrote it) | Phase 3 |
+| [atcoder/ac-library](https://github.com/atcoder/ac-library) | AtCoder (official) | Practice contest: https://atcoder.jp/contests/practice2 | Phase 5: segment tree, DSU, modint |
+| [the-tourist/algo](https://github.com/the-tourist/algo) | tourist, Legendary Grandmaster | — | Phase 5: study his style |
+| [nealwu/competitive-programming](https://github.com/nealwu/competitive-programming) | Neal Wu, Legendary Grandmaster | Contest screencasts: https://www.youtube.com/@NealWuProgramming | Phase 5 |
+| [ecnerwala/cp-book](https://github.com/ecnerwala/cp-book) | ecnerwala, Legendary Grandmaster | Screencasts, e.g. https://www.youtube.com/watch?v=CBoukFNzHMA | Phase 6 |
+| [kactl](https://github.com/kth-competitive-programming/kactl) | KTH ICPC team | — | Phase 6: advanced team notebook |
